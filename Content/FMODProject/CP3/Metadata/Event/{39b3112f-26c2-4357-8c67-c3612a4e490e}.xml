@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{39b3112f-26c2-4357-8c67-c3612a4e490e}">
 		<property name="name">
-			<value>dont click me</value>
+			<value>dont click me 2</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>
